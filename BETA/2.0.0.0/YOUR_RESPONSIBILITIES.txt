@@ -1,0 +1,13 @@
+======================== YOUR RESPONSIBILITIES ========================
+
+«KEEP THE KEY SECURE.
+BACK UP THE SCRIPT AND OTHER IMPORTANT DATA.
+INTEGRATE THE CODE CORRECTLY.»
+
+======================== OUR RESPONSIBILITIES ========================
+
+«PROVIDE ACCURATE DATA.
+PROVIDE CLEAR AND ACCURATE INFORMATION.
+STATE THE REAL LIMITATIONS OF THE SYSTEM.»
+
+======================================================================
