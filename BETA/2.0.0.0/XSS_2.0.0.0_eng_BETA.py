@@ -1,39 +1,19 @@
-
-#============================================================
-
-#XSS SYS
-
-#Project: XSS SYS
-
-#Developer: DEX
-
-#GitHub: https://github.com/DexCode12
-
-#Repository: https://github.com/DexCode12/XSS-SYS
-
-#Contact: [YOUR EMAIL ADDRESS]
-
-#Version: 2.0.0.0 BETA
-
-#License: Apache License 2.0
-
-#SPDX-License-Identifier: Apache-2.0
-
-#Copyright 2026 DEX
-
-#This project is licensed under the Apache License,
-
-#Version 2.0.
-
-#You may obtain a copy of the License at:
-
-#https://www.apache.org/licenses/LICENSE-2.0
-
-#Original copyright and license notices must be preserved.
-
-#Modified files must clearly indicate their changes.
-
-#============================================================
+# ============================================================
+# XSS SYS
+# Developer: DEX
+# GitHub: https://github.com/DexCode12
+# Repository: https://github.com/DexCode12/XSS-SYS
+#
+# Version: 2.0.0.0 BETA
+# Copyright 2026 DEX
+# License: Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
+#
+# Licensed under the Apache License, Version 2.0.
+# You may obtain a copy of the License at:
+# https://www.apache.org/licenses/LICENSE-2.0
+#
+# ============================================================
 
 
 
