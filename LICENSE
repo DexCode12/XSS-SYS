@@ -1,0 +1,134 @@
+XSS SYS CUSTOM LICENSE (XSCL)
+Version 1.0 – BETA EDITION
+Copyright (c) 2026 DEX
+
+============================================================
+
+1. PROJECT INFORMATION
+   ============================================================
+
+Project Name: XSS SYS
+Developer: DEX
+GitHub Username: DexCode12
+Developer URL: [DEVELOPER URL]
+Contact Email: [CONTACT EMAIL]
+Licensed Version: 2.0.0.0 BETA
+
+============================================================
+2. LICENSE GRANT
+
+This license grants users worldwide, non-exclusive permission
+to:
+
+- Use the software for personal purposes.
+- Use the software for commercial purposes.
+- Study and inspect the source code.
+- Modify and improve the source code.
+- Create derivative works.
+- Redistribute original or modified versions.
+- Integrate the software into other projects.
+
+These permissions are subject to the conditions below.
+
+============================================================
+3. MANDATORY ATTRIBUTION
+
+The original developer attribution must be preserved.
+
+Every redistributed source-code version must retain the
+original XSS SYS license notice inside its source code.
+
+The original developer name (DEX), project name (XSS SYS),
+and original project URL must not be removed from the
+license notice.
+
+Contributors may add their own names and contribution
+information, but must not replace the original attribution.
+
+Redistributed binary or compiled versions must include
+a copy of this license or an accompanying notice containing
+the original attribution and project URL.
+
+============================================================
+4. MODIFICATION AND REDISTRIBUTION
+
+Users are free to modify, adapt, and redistribute the
+software.
+
+Modified versions must clearly identify that modifications
+have been made.
+
+Modified versions must not falsely claim to be official
+releases developed or published by DEX.
+
+Redistributors must provide recipients with a copy of
+this license.
+
+============================================================
+5. REQUIRED SOURCE-CODE NOTICE
+
+The original XSS SYS license comment must remain in the
+source code when source code is redistributed.
+
+Removing or replacing this notice does not grant permission
+to redistribute the software without attribution.
+
+============================================================
+6. NO SECURITY GUARANTEE
+
+XSS SYS 2.0.0.0 BETA is an experimental software release.
+
+No guarantee is made regarding:
+
+- Cryptographic security.
+- Resistance to attacks.
+- Data confidentiality.
+- Error-free operation.
+- Compatibility with other versions.
+- Suitability for sensitive or important data.
+
+This software must not be considered a proven
+cryptographic protection system.
+
+============================================================
+7. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED.
+
+THE DEVELOPER SHALL NOT BE LIABLE FOR CLAIMS, DAMAGES,
+OR OTHER LIABILITY ARISING FROM THE USE OR DISTRIBUTION
+OF THE SOFTWARE, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
+
+============================================================
+8. TERMINATION
+
+If a user fails to comply with the conditions of this
+license, the permissions granted under this license
+terminate until the violation is corrected, subject
+to applicable law.
+
+============================================================
+9. SCOPE AND APPLICABILITY
+
+This license applies to XSS SYS version 2.0.0.0 BETA.
+
+Other versions and future releases may be distributed
+under separate license terms.
+
+This license is intended for worldwide use, subject
+to applicable laws and regulations.
+
+============================================================
+10. COPYRIGHT AND OWNERSHIP
+
+Copyright and original authorship remain attributed
+to DEX.
+
+Contributions do not automatically transfer ownership
+of the original project.
+
+============================================================
+
+END OF XSS SYS CUSTOM LICENSE
+XSCL VERSION 1.0 – BETA EDITION
