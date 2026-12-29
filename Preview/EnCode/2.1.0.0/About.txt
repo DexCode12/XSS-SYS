@@ -1,1 +1,8 @@
-
+PATCH NOTES
+1. Errors have been fixed. 
+2. Potential errors were prevented. 
+3. Efforts were made to increase privacy.
+4. The simplified code structure was redesigned from scratch.
+5. Compatibility with previous versions has been preserved. 
+6. Encode logic has changed. 
+8. Potential input errors were prevented. 
