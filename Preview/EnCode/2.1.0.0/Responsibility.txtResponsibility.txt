@@ -1,0 +1,2 @@
+It is your responsibility to keep the KEY inside the code safe. 
+We are not responsible for situations such as data theft. 
